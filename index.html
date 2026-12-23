@@ -1,23 +1,758 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 자동차책임보험료 기준과 전기차 보험 특약·할인 총정리</title>
+  <meta name="description" content="2027년 자동차책임보험료 법정 한도와 미가입 과태료, 전기차 전용 특약(배터리·화재안심보험), 경력인정 할인율, 자차 자기부담금 기준을 실전 사례로 정리했습니다." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="date" content="2026-12-24" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 자동차책임보험료 기준과 전기차 보험 특약·할인 총정리" />
+  <meta property="og:description" content="2027년 자동차책임보험료 법정 한도와 미가입 과태료, 전기차 전용 특약(배터리·화재안심보험), 경력인정 할인율, 자차 자기부담금 기준을 실전 사례로 정리했습니다." />
+  <meta property="article:published_time" content="2026-12-24" />
+  <meta property="article:modified_time" content="2026-12-24" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+    header.page-header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+    h1 {
+      font-size: clamp(1.5rem, 3.2vw, 2.05rem);
+      line-height: 1.3;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+    .bluf-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 6px;
+    }
+    .bluf-box strong { color: var(--accent); }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 32px;
+    }
+    nav.toc h2 {
+      font-size: 1rem;
+      margin: 0 0 10px;
+      border: 0;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 18px;
+    }
+    nav.toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.94rem;
+    }
+    nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+    section { margin-bottom: 38px; }
+    h2 {
+      font-size: 1.35rem;
+      line-height: 1.35;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    h3 {
+      font-size: 1.1rem;
+      line-height: 1.4;
+      margin: 22px 0 8px;
+      color: #1e293b;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.93rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      padding: 10px 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: #f1f5f9;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    tbody tr:last-child td { border-bottom: 0; }
+    dl {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 14px 0 18px;
+    }
+    dt {
+      font-weight: 700;
+      margin-top: 10px;
+      color: #0f172a;
+    }
+    dt:first-child { margin-top: 0; }
+    dd {
+      margin: 4px 0 0;
+      color: #334155;
+    }
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    .sim-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 22px;
+      background: #ffffff;
+    }
+    .sim-card h3 { margin-top: 0; color: var(--accent); }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .faq-item:last-child { border-bottom: 0; }
+    .faq-item h3 { margin: 0 0 8px; }
+    .source-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 0.92rem;
+    }
+    footer.page-footer {
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 18px 14px 44px; }
+      body { font-size: 15px; }
+      .sim-card { padding: 14px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 자동차책임보험료 기준과 전기차 보험 특약·할인 총정리",
+        "description": "2027년 자동차책임보험료 법정 한도와 미가입 과태료, 전기차 전용 특약(배터리·화재안심보험), 경력인정 할인율, 자차 자기부담금 기준을 실전 사례로 정리했습니다.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "mainEntity": { "@id": "#article" }
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "headline": "2027 자동차책임보험료 기준과 전기차 보험 특약·할인 총정리",
+        "description": "자동차손해배상 보장법에 따른 의무보험 한도, 가입경력·할인할증등급 산정 원리, 전기차 전용 특약 및 전기자동차 화재안심보험, 자차 자기부담금과 실전 시뮬레이션을 설명합니다.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "mainEntityOfPage": { "@id": "#webpage" },
+        "about": [
+          { "@type": "Thing", "name": "자동차책임보험료" },
+          { "@type": "Thing", "name": "자동차손해배상 보장법" },
+          { "@type": "Thing", "name": "전기자동차 보험" },
+          { "@type": "Thing", "name": "전기자동차 화재안심보험" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faqpage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "자동차책임보험만 가입하면 얼마까지 보장되고 미가입 과태료는 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자동차손해배상 보장법 시행령 제3조에 따른 의무보험 기본 한도는 대인배상Ⅰ 사망·후유장애 1인당 최고 1억5천만원(부상 3천만원)과 대물배상 사고당 2천만원입니다. 의무보험에 가입하지 않으면 자동차손해배상 보장법 제48조에 따라 비사업용 승용차 기준 대인 60만원·대물 30만원 상한(법률상 300만원 이하 범위 내 일수별 부과)의 과태료가 부과되며, 미가입 상태로 운행하면 제46조제3항에 따라 1년 이하의 징역 또는 1천만원 이하의 벌금에 처해집니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차는 일반 자동차보다 책임보험료나 자차보험료가 더 비싼가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전기차의 대인배상Ⅰ·대물배상 책임보험료는 운전자 연령·경력·사고등급이 지배적이지만, 자기차량손해(자차) 보험료는 고전압 구동용 배터리와 전자장치 수리비 때문에 내연기관차보다 높게 형성되는 경향이 있습니다. 금융감독원 과거 통계에서도 전기차 자차 평균 수리비는 비전기차보다 약 30% 이상 높게 나타났으며, 세부 차종별 자차 요율은 보험개발원 차량기준가액과 차량모델등급(1~26등급)에 따라 달라집니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부모님 차를 같이 운전했는데 첫차 보험료 할인을 바로 받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "부모님 자동차보험에 종피보험자 및 가입경력인정대상자로 등록되어 운전했다면 본인 명의 첫차 가입 시 최대 3년의 보험가입경력을 인정받아 요율을 크게 낮출 수 있습니다. 참조순보험요율 기준 가입경력 1년 미만 100.0% 대비 3년 이상은 71.1%가 적용되며, 부모님 계약에 등록된 피보험자 전원이 최근 3년간 무사고인 경우 무사고 경력까지 함께 반영되어 금융감독원 예시 기준 최대 46%대까지 절감 효과가 나타납니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "공동명의로 차를 사면 무조건 자동차보험료가 싸지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "공동명의 차량은 지분율(예: 99대 1)이 아니라 보험 계약상 기명피보험자의 연령·경력·사고등급에 따라 보험료가 산정되므로, 경력이 긴 부모를 기명피보험자로 두고 자녀가 종피보험자로 운전할 때만 초기 보험료가 낮아집니다. 다만 부모님의 우량할인등급 자체가 자녀에게 승계되지는 않으며, 향후 자녀 단독명의로 전환할 때 이전 지분에 대한 취득세(승용차 7% 등)가 다시 발생할 수 있고 공동명의 기간 중 사고 시 주피보험자의 보험료가 할증됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "대물배상은 2억원과 10억원 중 어떤 것을 선택하는 게 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "고가 수입차·전기차 보급과 다중 추돌 위험을 고려하면 대물배상 한도는 2억원보다 10억원으로 높이는 편이 손익 대비 유리합니다. 한도를 2억원에서 10억원으로 상향할 때 전체 보험료에서 증가하는 비중은 통상 소폭에 그치지만, 주행 중 연쇄 추돌이나 충전설비·건물 파손 시 2억원 초과 손해액을 개인 재산으로 배상해야 하는 파산 위험을 막아줍니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "차량 운전자를 오늘 바로 추가하면 당일 사고도 보상되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기존 자동차보험의 운전자 범위·연령 한정을 넓히는 계약 변경(배서)이나 일반 단기운전자확대특약은 원칙적으로 변경 신청일 당일 24시(다음 날 0시)부터 효력이 발생하므로 신청 당일 사고는 보상받지 못할 수 있습니다. 오늘 즉시 다른 사람이 운전해야 한다면 운전자가 직접 가입해 결제 즉시 효력이 시작되는 원데이자동차보험이나 보험사가 별도로 제공하는 실시간 임시운전자특약 가능 여부를 먼저 확인해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차 주차 중 화재가 나면 내 자동차보험으로 배상해야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026년 7월 1일 출범한 전기자동차 화재안심보험 참여 제작·수입사가 판매한 최초 등록일 기준 만 10년 이내 전기차는 주차 또는 충전 중 발생한 화재(원인 미상 포함)의 제3자 대물 피해를 사고당 최대 150억원(연간 450억원)까지 별도 가입 없이 선제 보상받습니다. 다만 미참여 브랜드 차량, 최초 등록 10년 초과 차량, 주행 중 교통사고 화재는 제외되므로 기존 자동차보험 대물배상 한도를 충분히 유지해야 합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="page-header">
+      <div class="badge-row">
+        <span class="badge">2027년 적용 제도 기준</span>
+        <span>자동차책임보험 · 전기차 종합보험 실무 가이드</span>
+        <span>최종 확인일: <time datetime="2026-12-24" data-auto-date="latest">2026년 12월 24일</time></span>
+      </div>
+      <h1>2027 자동차책임보험료 기준과 전기차 보험 특약·할인 총정리</h1>
+      <div class="bluf-box" role="note" aria-label="핵심 요약">
+        <strong>핵심 결론:</strong> <strong>자동차책임보험료</strong>는 「자동차손해배상 보장법」에 따라 모든 차량 보유자가 의무 가입해야 하는 대인배상Ⅰ(사망·후유장애 최고 1억5천만원, 부상 3천만원)과 대물배상(2천만원)의 기초 보험료이며, 연령·가입경력요율·사고할인할증등급(1Z~29P)에 따라 산출됩니다. 특히 2027년 기준 전기차 운전자라면 책임보험만으로는 고가 배터리 수리비와 대물 초과 손해를 방어할 수 없으므로, <strong>2026년 7월 시행된 전기자동차 화재안심보험(최대 150억원)</strong>과 <strong>9월 개정 표준약관(경상환자 8주룰)</strong>을 전제로 대물배상 상향·배터리 신품가액 특약·할인특약 조합을 함께 설계해야 실질 부담을 낮출 수 있습니다.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>목차</h2>
+      <ol>
+        <li><a href="#sec-liability">자동차책임보험료 의무 한도·과태료·구상 구조</a></li>
+        <li><a href="#sec-pricing">연령·운전경력·무사고 등급 산정 원리</a></li>
+        <li><a href="#sec-ev-riders">할인특약 요율 범위 및 전기차 전용 특약</a></li>
+        <li><a href="#sec-disputes">실무 분쟁·예외 기준 (명의·자기부담금·대차·배서)</a></li>
+        <li><a href="#sec-2027-law">2027년 적용 최신 제도 및 법령 근거</a></li>
+        <li><a href="#sec-simulations">조건 변경 전/후 실전 시뮬레이션 3건</a></li>
+        <li><a href="#faq">자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-liability">
+          <h2>1. 자동차책임보험료 의무 한도와 미가입 제재 구조</h2>
+          <p><strong>자동차책임보험료</strong>는 「자동차손해배상 보장법」 제5조에 따라 자동차 보유자가 반드시 유지해야 하는 의무담보(대인배상Ⅰ·대물배상 2천만원) 비용으로, 책임보험만 가입한 경우 한도 초과 손해액은 가해자 개인 재산으로 배상해야 합니다. 의무보험 미가입 상태에서는 지자체 과태료가 일수별로 누적되며, 미가입 차량을 실제 도로에서 운행하면 형사처벌 대상이 됩니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>자동차책임보험(의무보험) 법정 보상 한도와 종합보험(임의보험) 비교 기준</caption>
+              <thead>
+                <tr>
+                  <th scope="col">구분</th>
+                  <th scope="col">보장 담보</th>
+                  <th scope="col">법정 의무 한도 및 내용</th>
+                  <th scope="col">종합보험 확대 시 주요 차이</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>대인배상Ⅰ</strong> (의무)</td>
+                  <td>타인의 사망·부상·후유장애</td>
+                  <td>사망·후유장애 1인당 최고 1억5천만원(사망 최저 2천만원), 부상 상해급별 최고 3천만원</td>
+                  <td>대인배상Ⅱ 추가 시 책임보험 초과 손해액 <strong>무한</strong> 보상 및 교통사고처리특례법상 공소권 제한 혜택 적용 가능(중대법규 위반 제외)</td>
+                </tr>
+                <tr>
+                  <td><strong>대물배상</strong> (의무)</td>
+                  <td>상대 차량·건물·시설물 재산 피해</td>
+                  <td>사고 1건당 <strong>2천만원</strong> 한도(2016년 4월 이후 최저 가입기준 고정)</td>
+                  <td>임의보험으로 2억~10억원 확대 시 고가 수입차·전기차 파손 및 다중 추돌 초과 배상액 방어</td>
+                </tr>
+                <tr>
+                  <td><strong>자기신체/자차</strong> (임의)</td>
+                  <td>운전자 본인 상해 및 내 차 파손</td>
+                  <td>책임보험 단독 가입 시 <strong>보장 없음</strong></td>
+                  <td>자기신체사고/자동차상해 및 자기차량손해(자차), 전기차 배터리 신가보상 등 특약 선택</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>의무보험 미가입 과태료와 중대 법규 위반 사고부담금</h3>
+          <p>의무보험을 하루라도 끊어지게 방치하면 「자동차손해배상 보장법」 제48조제3항제1호(300만원 이하 과태료 범위)에 따라 비사업용 승용차 기준 대인Ⅰ 최대 60만원·대물 최대 30만원(합산 상한 90만원)까지 일수별 과태료가 부과됩니다. 또한 의무보험 미가입 상태에서 운행하면 제46조제3항제2호에 따라 <strong>1년 이하의 징역 또는 1천만원 이하의 벌금</strong>에 처해집니다.</p>
+          <p>설령 책임보험에 가입되어 있더라도 음주운전, 무면허운전, 마약·약물운전, 뺑소니(사고 후 미조치) 사고를 일으키면 「자동차손해배상 보장법」 제29조제1항에 따라 보험사가 피해자에게 먼저 지급한 의무보험금 <strong>전액</strong>(대인Ⅰ 피해자별 한도 내 전액, 대물 2천만원 한도 내 전액)을 운전자 측에 사고부담금으로 구상합니다.</p>
+        </section>
+
+        <section id="sec-pricing">
+          <h2>2. 연령·운전경력·무사고 등급에 따른 보험료 산정 원리</h2>
+          <p>자동차책임보험료와 종합보험료는 차량 가격만이 아니라 기명피보험자의 <strong>보험가입경력요율</strong>(최대 3년 인정), <strong>우량할인·불량할증등급</strong>(1Z~29P), <strong>운전자 연령·범위 한정</strong> 세 축이 곱해져 산출됩니다. 특히 첫차 가입자는 경력과 무사고 등급이 낮아 기본 보험료가 높게 출발하므로 경력 인정 제도와 범위 제한 활용 여부가 총보험료를 좌우합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>자동차보험 핵심 요율 산정 요소 및 할인·할증 구조 (금융감독원·보험개발원 제도 기준)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">산정 요소</th>
+                  <th scope="col">구분 및 등급 체계</th>
+                  <th scope="col">보험료 반영 원리 및 요율 차이</th>
+                  <th scope="col">실무 활용 핵심 포인트</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>보험가입경력요율</strong></td>
+                  <td>1년 미만 / 1년 / 2년 / 3년 이상</td>
+                  <td>참조순보험요율 기준 1년 미만 <strong>100.0%</strong> → 1년 <strong>79.7%</strong> → 2년 <strong>72.7%</strong> → 3년 이상 <strong>71.1%</strong></td>
+                  <td>종피보험자·군 운전병·장기렌터카·관공서/법인 운전직 경력 합산 최대 3년 인정, 가입 후 사후 환급 가능</td>
+                </tr>
+                <tr>
+                  <td><strong>우량할인·불량할증등급</strong></td>
+                  <td>총 29등급 (1Z ~ 29P, 최초 가입 11Z)</td>
+                  <td>무사고 1년마다 1등급 상승(할인), 사고 시 사고점수 1점당 1등급 하락(등급당 통상 <strong>약 5~7%</strong> 변동)</td>
+                  <td>3년 이상 경력단절 장기 무사고자도 2024년 8월 이후 과거 우량등급 합리적 승계·재적용 보호</td>
+                </tr>
+                <tr>
+                  <td><strong>운전자 범위·연령 한정</strong></td>
+                  <td>1인/부부/가족/누구나 + 만 21~48세 이상 등</td>
+                  <td>운전 가능 인원을 좁히고 최저 연령을 높일수록 위험률이 낮아져 큰 폭으로 절감</td>
+                  <td>최연소 운전자 생년월일 기준 미달 시 대인Ⅱ·대물 초과·자차 면책되므로 정확히 일치 필수</td>
+                </tr>
+                <tr>
+                  <td><strong>법규위반경력요율</strong></td>
+                  <td>무면허·음주·중앙선침범·속도위반 등</td>
+                  <td>최근 평가기간 내 중대 법규 위반·신호위반 횟수에 따라 별도 할증률 부과</td>
+                  <td>마약·약물 및 음주·뺑소니 이력은 갱신 시 대폭 할증 또는 공동인수 전환 요인</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <strong>2026년 11월 청년층 가입 절차 개편 유의사항:</strong> 금융감독원은 만 19~34세 청년층이 첫차 보험에 가입할 때 경력 인정 제도와 할인특약을 놓치지 않도록 온라인·대면·TM 가입 화면에 별도 안내 절차를 의무화했습니다. 가입 당시 증빙을 못 냈더라도 보험기간 중이나 종료 후 경력 인정 서류를 제출하면 차액을 돌려받을 수 있습니다.
+          </div>
+        </section>
+
+        <section id="sec-ev-riders">
+          <h2>3. 주요 할인특약 요율 범위 및 전기차 전용 특약 비교</h2>
+          <p>자동차보험 특약은 보험료를 직접 깎아주는 <strong>할인특약</strong>(마일리지·UBI·첨단안전장치·자녀·5부제)과 고전압 부품 파손이나 충전 중 사고 공백을 메워주는 <strong>전기차 전용 보장 특약</strong>으로 나뉩니다. 할인특약은 조건을 만족해도 자동 적용되지 않는 항목(자녀·UBI·블랙박스 등)이 많으므로 증빙 등록 여부를 반드시 확인해야 합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>주요 자동차보험 할인특약 적용 요건 및 통상 할인율 범위</caption>
+              <thead>
+                <tr>
+                  <th scope="col">특약명</th>
+                  <th scope="col">적용 요건 및 증빙 방식</th>
+                  <th scope="col">통상 할인율 범위 (보험사별 상이)</th>
+                  <th scope="col">체크포인트 및 중복 여부</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>마일리지(주행거리) 특약</strong></td>
+                  <td>연간 환산 주행거리 15,000km 이하(계기판 사진 또는 커넥티드카 데이터 제출)</td>
+                  <td>구간별 통상 <strong>약 3%~45%대</strong> 후정산 환급 (일부 보험사 전기차 2~3%p 내외 추가 우대)</td>
+                  <td>2022년 4월부터 자동 가입되나 만기 전후 최종 주행거리 미제출 시 환급 불가</td>
+                </tr>
+                <tr>
+                  <td><strong>UBI 안전운전 특약</strong></td>
+                  <td>티맵·네이버지도·카카오·커넥티드카 일정 주행거리 및 안전운전 점수(통상 70점 이상)</td>
+                  <td>점수·연령별 통상 <strong>약 3%~29%대</strong> 선할인 또는 환급</td>
+                  <td>내비게이션 앱 간 중복 할인은 불가한 경우가 많으므로 가장 높은 할인율 1개 선택</td>
+                </tr>
+                <tr>
+                  <td><strong>첨단안전장치 특약</strong></td>
+                  <td>긴급제동장치(AEB)·차선이탈경고(LDW)·스마트크루즈·어라운드뷰 장착</td>
+                  <td>장치 조합·연령별 통상 <strong>약 1%~24%대</strong> 할인</td>
+                  <td>출고 순정 옵션은 자동 조회되기도 하나, 일부 트림은 장착 사진 제출 요구</td>
+                </tr>
+                <tr>
+                  <td><strong>자녀(태아) 할인 특약</strong></td>
+                  <td>기명피보험자(또는 배우자)의 태아 또는 약관상 영유아·아동 자녀 보유</td>
+                  <td>자녀 수·연령별 통상 <strong>약 5%~17%대</strong> 할인</td>
+                  <td>가족관계증명서·임신확인서 제출 필수, 1인·부부한정 조건에서만 적용되는 경우 다수</td>
+                </tr>
+                <tr>
+                  <td><strong>블랙박스 / 차량 5부제 특약</strong></td>
+                  <td>차량용 블랙박스 장착 사진(블랙박스) / 요일제·5부제 자율 참여(2026년 도입)</td>
+                  <td>블랙박스 <strong>약 1%~7%</strong> / 차량 5부제 연 <strong>2%</strong> 수준(사후환급형)</td>
+                  <td>5부제 특약은 마일리지 특약과의 중복 제한 여부 및 참여 조건을 상품별로 확인</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>전기차 전용 보장 특약 4종과 보장 공백 주의사항</h3>
+          <p>전기차는 내연기관차와 책임보험 구조는 동일하지만 고가 구동용 배터리 파손 시 감가상각 공제액이 크므로 <strong>배터리 신품가액 보상 특약</strong>과 <strong>충전 중 위험 보장 특약</strong>을 우선 점검해야 합니다. 단, 배터리 자연 노후화에 따른 주행거리 감소는 보험이 아니라 제조사 보증(Warranty) 영역입니다.</p>
+
+          <dl>
+            <dt>전기자동차 배터리 신품가액(신가) 보상 특약</dt>
+            <dd>자차 사고로 구동용 배터리가 파손되어 새 부품으로 교환할 때, 기본 자차 약관에서 차감하는 사용 연수별 감가상각 금액을 추가 보상합니다. 다만 신품 교체비 포함 총 수리비가 차량의 보험가액을 초과할 때는 보험가액 한도 내에서만 지급되는 등 약관상 한도를 확인해야 합니다.</dd>
+            <dt>전기자동차 충전 중 위험 보장 특약</dt>
+            <dd>충전설비를 이용해 충전하는 중 발생한 화재·폭발·감전 사고로 운전자(피보험자)가 다치거나 사망한 경우 및 구동용 배터리·모터·감속기 등의 전기적 손해를 보상합니다(보험사별로 인명피해만 보장하거나 대물·배터리 전기적 손해까지 포함하는 등 범위가 다름).</dd>
+            <dt>전기자동차 초과수리비용 지원 특약</dt>
+            <dd>배터리·하부 프레임 파손 등으로 수리비가 사고 당시 차량가액을 넘어섰을 때, 전손 대신 수리해 운행할 수 있도록 차량가액의 120~130% 수준까지 초과 수리비를 지원합니다(보험사별 제공 여부 상이).</dd>
+            <dt>전기차 긴급견인거리 확대·운반비용 지원 특약</dt>
+            <dd>방전이나 사고 시 구동축 손상 방지를 위해 평판 트럭(어부바카) 견인이 잦은 전기차 특성을 고려해, 기본 견인거리(예: 10km)를 50~100km 이상으로 늘려줍니다.</dd>
+          </dl>
+        </section>
+
+        <section id="sec-disputes">
+          <h2>4. 실무 분쟁·예외 기준 5가지 핵심 정리</h2>
+          <p>자동차보험 가입과 사고 처리 실무에서는 약관상 정의와 일반 통념이 달라 발생하는 5가지 분쟁 영역(차량가액·명의·자기부담금·대차료·배서 효력시점)을 사전에 구분해야 불이익을 피할 수 있습니다. 특히 전기차와 수입차는 부품 수급 지연과 차량모델등급 차이로 인해 예상치 못한 자기부담이나 할증이 발생하기 쉽습니다.</p>
+
+          <h3>① 세부 트림·차량기준가액과 차량모델등급 차이</h3>
+          <p>자차보험료는 실제 차량 구매가격이나 보조금 반영가가 아니라 보험개발원이 분기마다 산정하는 <strong>차량기준가액표</strong>와 <strong>차량모델등급(1~26등급)</strong>을 기준으로 산정됩니다. 26등급에 가까울수록 저속 충돌 시 손상성과 수리성이 우수해 자차 요율이 낮고(참조요율 기준 26등급 50%, 16등급 100%, 1등급 200%), 같은 모델이라도 배터리 용량·전후륜 구동·옵션 트림에 따라 기준가액이 달라지므로 가입 전 <strong>[직접 확인 필요: 보험개발원 차량모델등급·차량기준가액 조회]</strong>로 본인 트림 코드를 확인해야 합니다.</p>
+
+          <h3>② 단독명의 vs 공동명의(99:1) 경력 인정 및 세금 분기점</h3>
+          <p>부모(예: 99% 또는 1%)와 자녀가 자동차를 공동명의로 등록해도 보험료는 지분율이 아니라 보험 계약의 <strong>기명피보험자</strong> 기준으로 산정됩니다. 자녀가 종피보험자 및 가입경력인정자(일반 계약 최대 2명, 부부·지정1인은 1명)로 등록되면 최대 3년의 가입경력은 인정받지만, 부모님의 우량할인·불량할증등급(예: 29P) 자체는 자녀에게 승계되지 않습니다. 또한 향후 단독명의로 지분을 정리할 때 넘겨받는 지분만큼 취득세(승용차 7% 등)가 부과되며, 공동명의 기간 중 자녀가 사고를 내면 주피보험자의 보험료가 할증되는 점에 유의해야 합니다.</p>
+
+          <h3>③ 자차 자기부담금 20% 구조와 물적사고 할증기준금액</h3>
+          <p>자기차량손해(자차) 사고 시 계약자가 내는 자기부담금은 정률 20%(또는 30%)로 계산하되 최소·최대 한도를 따르며, 통상 선택하는 물적사고 할증기준금액(200만원) 기준에서는 <strong>최소 20만원(기준금액의 10%)~최대 50만원</strong>이 적용됩니다(단, 차량 전손 시 자기부담금 미공제). 갱신 할증 여부는 상대방 대물배상 지급액과 내 차 자차 지급보험금(수리비에서 자기부담금을 뺀 금액)을 <strong>합산</strong>하여 기준금액(50·100·150·200만원) 초과 여부로 판정하며, 기준금액 이하 사고라도 사고점수 0.5점이 기록되어 3년 내 2건이 누적되면 1점(1등급 하락) 할증됩니다.</p>
+
+          <h3>④ 수입·고출력 전기차 수리 시 대차료(렌트비)와 할증 분기점</h3>
+          <p>피해 차량 수리 기간 대차료는 자동차보험 표준약관상 배기량과 연식이 유사한 동급 최저요금 대여차(전기차·하이브리드 등 배기량 비교가 어려운 차종은 차량 크기·차급 함께 고려)의 통상요금을 기준으로 수리 기간 최대 25일(160시간 초과 등 부득이한 지연 시 30일) 한도로 산정되며, 렌트를 이용하지 않으면 기준 대차료의 35%를 교통비로 지급받습니다. 다만 2026년 8월 및 10월 대법원 판결(2024다205361·2024다235959 등)은 피해자의 직접청구권 손해액을 법원이 산정할 때 약관의 '동급 최저요금' 기준에 구속되지 않고 '객관적 사용가치가 같은 차'의 시장 대여가액을 기준으로 본다는 점을 명시했으므로(단, 대차 필요성·금액 상당성 증명책임은 청구 측), 고가 수입·전기차 사고 시 대물 지급액이 급격히 커져 가해 측 할증 기준을 쉽게 넘길 수 있습니다.</p>
+
+          <h3>⑤ 중도 계약 변경(배서) 효력 발생 시점</h3>
+          <p>자동차보험은 신규 차량(신차·중고차) 최초 가입 시에는 보험료 납입 즉시(영수시점) 보장이 시작되지만, 계약 유지 중 운전자 범위·연령을 바꾸거나 특약을 추가하는 <strong>배서(계약 변경)는 변경일 당일 24시(다음 날 0시)</strong>부터 효력이 발생합니다. 따라서 가족·지인이 당일 운전해야 할 때 일반 운전자 범위 변경이나 일반 임시운전자특약만 신청하고 바로 운전하면 무보장 사고가 되므로, 가입·결제 즉시 효력이 발생하는 원데이자동차보험이나 실시간 임시운전자특약 지원 여부를 반드시 확인해야 합니다.</p>
+        </section>
+
+        <section id="sec-2027-law">
+          <h2>5. 2027년 적용 최신 제도 및 법령 변화 핵심</h2>
+          <p>2027년 자동차보험 계약 및 사고 보상에서는 <strong>2026년 7월 시행된 전기자동차 화재안심보험</strong>과 <strong>2026년 9월 개정 자동차보험 표준약관(경상환자 8주룰·향후치료비 개편)</strong>, 그리고 <strong>2027년 순차 적용되는 맞춤형 보험약관</strong>이 핵심 기준으로 작동합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2027년 자동차책임보험·전기차보험에 적용되는 주요 법령 및 정책 제도 현황</caption>
+              <thead>
+                <tr>
+                  <th scope="col">제도·법령명</th>
+                  <th scope="col">시행 시점</th>
+                  <th scope="col">핵심 내용 및 적용 대상</th>
+                  <th scope="col">가입자 유의사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>전기자동차 화재안심보험</strong> (기후에너지환경부)</td>
+                  <td>2026. 7. 1. 출범 (3년 운영)</td>
+                  <td>참여 제작·수입사가 판매한 최초 등록 10년 이내 전기차의 <strong>주차·충전 중 화재</strong>(원인 미상 포함) 제3자 대물 피해 사고당 <strong>최대 150억원</strong>(연 450억원) 선제 보상</td>
+                  <td>차주 별도 가입·비용 부담 없음. 단, 미참여 브랜드 및 보조금 제외 차종, 주행 중 교통사고는 제외되므로 기존 대물배상 한도 유지 필수</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차보험 표준약관 개정</strong> (금융감독원)</td>
+                  <td>2026. 9. 10. 시행 (향후치료비는 10. 25. 이후 개시 계약 순차 적용)</td>
+                  <td>경상환자(상해 12~14급)가 <strong>8주 초과</strong> 치료 시 자동차손해배상진흥원 전문의료인 심사('8주룰'), 향후치료비 지급을 상해 1~11급 중상환자로 한정</td>
+                  <td>경상환자가 장기 치료가 필요한 경우 사고일로부터 7주 이내에 증빙 서류를 보험사에 제출해야 심사 진행 가능(심사비 보험사 부담)</td>
+                </tr>
+                <tr>
+                  <td><strong>보험약관 개선방안</strong> (금융감독원)</td>
+                  <td>2027년 1~3분기 순차 적용</td>
+                  <td>가입 특약만 담은 맞춤형 약관 제공(3분기), 보장 조항(파란색)·면책 조항(붉은색 굵은 글씨) 구분, 알기 쉬운 보험약관 용어사전 발간(1분기)</td>
+                  <td>청약 시 전자파일·책자 중 선택권 확대, 자동차보험 주요 분쟁 용어 확인 용이</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차손해배상 보장법</strong> (제5조·제29조·제46조·제48조)</td>
+                  <td>현행 유지 적용</td>
+                  <td>대인Ⅰ(1.5억/3천만)·대물(2천만) 의무 가입, 미가입 운행 시 형사처벌, 음주·무면허·마약·뺑소니 시 의무보험 한도 전액 구상</td>
+                  <td>차량 말소·폐차 전까지 책임보험 단 하루도 공백 없이 유지해야 과태료 예방</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-simulations">
+          <h2>6. 조건 변경 전/후 실전 시뮬레이션 3건</h2>
+          <p>개별 차량의 확정 원 단위 보험료는 차종·지역·보험사별 손해율에 따라 상이하므로, 아래 3가지 실전 시뮬레이션은 공식 제도 기준(참조순보험요율·자차 정률제·할증 점수 기준)과 <strong>기준 보험료 지수(100.0)</strong> 대비 상대 증감 모델로 설계했습니다.</p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 가입자: 가입경력 인정제도 등록 전 vs 후 비교</h3>
+            <p><strong>① 전제 조건:</strong> 만 28세 첫차(전기차 또는 준중형 승용차) 본인 명의 최초 가입, 운전자 범위 1인 한정·만 26세 이상 기준. A안(경력 미등록 1년 미만), B안(군 운전병 1년 6개월 + 장기렌터카 1년 6개월 = 3년 경력 인정), C안(부모님 명의 보험 종피보험자 + 가입경력인정자 등록 3년 무사고)을 비교합니다.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>첫차 가입경력 인정 전후 요율 지수 및 예상 할인율 비교 (참조순보험요율·금감원 예시 기준)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">비교 항목</th>
+                    <th scope="col">변경 전 (A안: 경력 미등록)</th>
+                    <th scope="col">변경 후 (B안: 운전병·장기렌터카 3년)</th>
+                    <th scope="col">변경 후 (C안: 부모 보험 3년 무사고)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>적용 가입경력요율</strong></td>
+                    <td>1년 미만 (100.0%)</td>
+                    <td>3년 이상 (71.1%)</td>
+                    <td>3년 이상 (71.1%) + 무사고 경력 동시 인정</td>
+                  </tr>
+                  <tr>
+                    <td><strong>최초 할인·할증 등급</strong></td>
+                    <td>11Z (기본)</td>
+                    <td>11Z (경력할인만 반영)</td>
+                    <td>무사고 경력 합산 우대 적용</td>
+                  </tr>
+                  <tr>
+                    <td><strong>상대 보험료 지수 (A안=100.0)</strong></td>
+                    <td>100.0</td>
+                    <td>약 71.1 (<strong>약 28.9% 절감</strong>)</td>
+                    <td>약 53.9 (<strong>금감원 예시 기준 약 46.1% 절감</strong>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>실제 확정 금액 확인처</strong></td>
+                    <td colspan="3">[직접 확인 필요: 보험다모아 및 각 손해보험사 다이렉트 공식 산출 화면]</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 요약:</strong> 본인 명의 보험 이력이 없어도 군 운전병·장기렌터카 3년 경력만으로 기준 요율이 약 28.9% 낮아지며, 부모님 보험에 종피보험자·가입경력인정자로 등록되어 최근 3년간 계약 내 피보험자 전원이 무사고였다면 무사고 경력까지 합산되어 최대 46%대까지 초기 부담이 줄어듭니다.</p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 한도: 법정 2천만원 vs 2억원 vs 10억원 비교</h3>
+            <p><strong>① 전제 조건:</strong> 30대 무사고 운전자, 전기차 운행 중 ① 주행 중 고가 수입차·전기차 연쇄 추돌 또는 도로·건물 파손(총 물적 손해액 4억5천만원 가정)과 ② 아파트 지하주차장 충전 중 원인 미상 화재(주변 차량·시설 피해 12억원 가정) 두 가지 위험을 비교합니다.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>대물배상 가입 한도별 보장 범위 및 사고 유형별 개인 배상액 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">비교 항목</th>
+                    <th scope="col">법정 최소 (2천만원)</th>
+                    <th scope="col">일반 설정 (2억원)</th>
+                    <th scope="col">확대 설정 (10억원)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>보험료 부담 구조</strong></td>
+                    <td>기준 (의무보험 최소치)</td>
+                    <td>대물 2천만→2억 상향 시 소폭 추가</td>
+                    <td>2억→10억 상향 시 <strong>전체 보험료 대비 극소폭 추가</strong> ([직접 확인 필요: 가입 보험사 견적 화면])</td>
+                  </tr>
+                  <tr>
+                    <td><strong>주행 중 4.5억원 사고 시</strong></td>
+                    <td>보험 2천만원 지급 / <strong>개인 부담 4억3천만원</strong></td>
+                    <td>보험 2억원 지급 / <strong>개인 부담 2억5천만원</strong></td>
+                    <td>보험 4.5억원 전액 지급 / <strong>개인 부담 0원</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>주차·충전 중 12억원 화재 시</strong></td>
+                    <td colspan="3">참여 제작사·최초 등록 10년 이내 전기차는 <strong>전기자동차 화재안심보험(최대 150억원)</strong> 우선 보상 가능 / 단, 미참여사·10년 초과·주행 중 화재는 개인 대물 한도(10억 등)로 방어</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 요약:</strong> 고가 차량과 다중 추돌이 잦은 도심 주행 환경에서는 대물 2억원도 단 한 번의 대형 사고로 뚫릴 수 있습니다. 특히 화재안심보험 적용 대상에서 제외되는 주행 중 사고나 10년 초과 차량까지 대비하려면 대물배상을 10억원으로 설정하는 편이 비용 대비 리스크 방어 효율이 압도적으로 높습니다.</p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 특약 복합 할인 및 자차 자기부담금·할증기준금액(200만원) 분기점</h3>
+            <p><strong>① 전제 조건:</strong> 연 주행거리 5,000km 이하, 내비게이션 안전운전 점수 70점 이상, 첨단안전장치(AEB·LDW) 장착 전기차 운전자(특약 적용 전 지수 100.0). 자차 조건은 자기부담률 20%(최저 20만원~최고 50만원), 물적사고 할증기준금액 200만원을 가정하고 단독/과실 사고 수리비 구간별 결과를 비교합니다.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>특약 적용 전후 보험료 지수 모델 및 자차 수리비 구간별 자기부담금·할증 분기점</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">구분 / 수리비 가정</th>
+                    <th scope="col">적용 산식 및 요율 구조</th>
+                    <th scope="col">운전자 부담 / 보험사 지급액</th>
+                    <th scope="col">물적사고 할증기준(200만원) 판정</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>특약 적용 전 → 후</strong></td>
+                    <td>마일리지(예: 25~30%대) × UBI(예: 15~20%대) × 첨단안전(예: 5~13%대) 복합 반영</td>
+                    <td>기준 지수 100.0 → 약 <strong>52.0~63.0</strong> 수준 절감 (단, 할인율·연산 방식은 [직접 확인 필요: 가입 보험사 특약 약관])</td>
+                    <td>할인특약은 사고 유무와 별개로 약정 조건 충족 시 선할인 또는 만기 환급</td>
+                  </tr>
+                  <tr>
+                    <td><strong>자차 수리비 50만원</strong></td>
+                    <td>50만원 × 20% = 10만원 → <strong>최저 한도 20만원 적용</strong></td>
+                    <td>자기부담금 <strong>20만원</strong> / 보험금 <strong>30만원</strong></td>
+                    <td>0.5점 (단일 건 등급 유지, 3년 내 2건 누적 시 1등급 하락)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>자차 수리비 150만원</strong></td>
+                    <td>150만원 × 20% = 30만원 (한도 내)</td>
+                    <td>자기부담금 <strong>30만원</strong> / 보험금 <strong>120만원</strong></td>
+                    <td>0.5점 (단일 건 등급 유지, 대물 지급액 합산 시 주의)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>자차 수리비 250만원</strong></td>
+                    <td>250만원 × 20% = 50만원 (최대 한도 도달)</td>
+                    <td>자기부담금 <strong>50만원</strong> / 보험금 <strong>200만원</strong></td>
+                    <td><strong>단독 200만원 이하 경계선(0.5점)</strong> — 단, 대물배상 1원이라도 합산 시 200만원 초과로 <strong>1점(1등급 하락)</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>자차 수리비 500만원</strong> (배터리 하부 손상 등)</td>
+                    <td>500만원 × 20% = 100만원 → <strong>최대 한도 50만원 적용</strong></td>
+                    <td>자기부담금 <strong>50만원</strong> / 보험금 <strong>450만원</strong> (신품가액 특약 미가입 시 감가상각 별도 부담 가능)</td>
+                    <td>200만원 초과 → <strong>1점(할인할증등급 1칸 하락, 통상 약 5~7% 할증)</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 요약:</strong> 50만원 미만의 경미한 외판 손상은 최저 자기부담금 20만원과 향후 3년간 0.5점 누적 할증 위험을 고려하면 자비 수리가 유리할 수 있습니다. 반면 전기차 배터리·하부 손상처럼 수리비가 250만~500만원을 넘어가면 자기부담금 상한(50만원)이 작동하고 신품가액 보상 특약 유무에 따라 실제 본인 지출이 크게 갈립니다.</p>
+          </div>
+        </section>
+
+        <section id="faq">
+          <h2>7. 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>자동차책임보험만 가입하면 얼마까지 보장되고 미가입 과태료는 얼마인가요?</h3>
+            <p>자동차손해배상 보장법 시행령 제3조에 따른 의무보험 기본 한도는 <strong>대인배상Ⅰ 사망·후유장애 1인당 최고 1억5천만원(부상 3천만원)</strong>과 <strong>대물배상 사고당 2천만원</strong>입니다. 의무보험에 가입하지 않으면 자동차손해배상 보장법 제48조에 따라 비사업용 승용차 기준 대인 60만원·대물 30만원 상한(법률상 300만원 이하 범위 내 일수별 부과)의 과태료가 부과되며, 미가입 상태로 운행하면 제46조제3항에 따라 1년 이하의 징역 또는 1천만원 이하의 벌금에 처해집니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전기차는 일반 자동차보다 책임보험료나 자차보험료가 더 비싼가요?</h3>
+            <p>전기차의 대인배상Ⅰ·대물배상 책임보험료는 운전자 연령·경력·사고등급이 지배적이지만, 자기차량손해(자차) 보험료는 고전압 구동용 배터리와 전자장치 수리비 때문에 내연기관차보다 높게 형성되는 경향이 있습니다. 금융감독원 과거 통계에서도 전기차 자차 평균 수리비는 비전기차보다 <strong>약 30% 이상 높게</strong> 나타났으며, 세부 차종별 자차 요율은 보험개발원 차량기준가액과 차량모델등급(1~26등급)에 따라 달라집니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>부모님 차를 같이 운전했는데 첫차 보험료 할인을 바로 받을 수 있나요?</h3>
+            <p>부모님 자동차보험에 종피보험자 및 가입경력인정대상자로 등록되어 운전했다면 본인 명의 첫차 가입 시 <strong>최대 3년의 보험가입경력</strong>을 인정받아 요율을 크게 낮출 수 있습니다. 참조순보험요율 기준 가입경력 1년 미만 100.0% 대비 3년 이상은 71.1%가 적용되며, 부모님 계약에 등록된 피보험자 전원이 최근 3년간 무사고인 경우 무사고 경력까지 함께 반영되어 금융감독원 예시 기준 <strong>최대 46%대</strong>까지 절감 효과가 나타납니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>공동명의로 차를 사면 무조건 자동차보험료가 싸지나요?</h3>
+            <p>공동명의 차량은 지분율(예: 99대 1)이 아니라 보험 계약상 <strong>기명피보험자의 연령·경력·사고등급</strong>에 따라 보험료가 산정되므로, 경력이 긴 부모를 기명피보험자로 두고 자녀가 종피보험자로 운전할 때만 초기 보험료가 낮아집니다. 다만 부모님의 우량할인등급 자체가 자녀에게 승계되지는 않으며, 향후 자녀 단독명의로 전환할 때 이전 지분에 대한 취득세(승용차 7% 등)가 다시 발생할 수 있고 공동명의 기간 중 사고 시 주피보험자의 보험료가 할증됩니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>대물배상은 2억원과 10억원 중 어떤 것을 선택하는 게 유리한가요?</h3>
+            <p>고가 수입차·전기차 보급과 다중 추돌 위험을 고려하면 대물배상 한도는 2억원보다 <strong>10억원</strong>으로 높이는 편이 손익 대비 유리합니다. 한도를 2억원에서 10억원으로 상향할 때 전체 보험료에서 증가하는 비중은 통상 소폭에 그치지만, 주행 중 연쇄 추돌이나 충전설비·건물 파손 시 2억원 초과 손해액을 개인 재산으로 배상해야 하는 파산 위험을 막아줍니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>차량 운전자를 오늘 바로 추가하면 당일 사고도 보상되나요?</h3>
+            <p>기존 자동차보험의 운전자 범위·연령 한정을 넓히는 계약 변경(배서)이나 일반 단기운전자확대특약은 원칙적으로 <strong>변경 신청일 당일 24시(다음 날 0시)</strong>부터 효력이 발생하므로 신청 당일 사고는 보상받지 못할 수 있습니다. 오늘 즉시 다른 사람이 운전해야 한다면 운전자가 직접 가입해 결제 즉시 효력이 시작되는 원데이자동차보험이나 보험사가 별도로 제공하는 실시간 임시운전자특약 가능 여부를 먼저 확인해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전기차 주차 중 화재가 나면 내 자동차보험으로 배상해야 하나요?</h3>
+            <p>2026년 7월 1일 출범한 전기자동차 화재안심보험 참여 제작·수입사가 판매한 최초 등록일 기준 만 10년 이내 전기차는 주차 또는 충전 중 발생한 화재(원인 미상 포함)의 제3자 대물 피해를 <strong>사고당 최대 150억원(연간 450억원)</strong>까지 별도 가입 없이 선제 보상받습니다. 다만 미참여 브랜드 차량, 최초 등록 10년 초과 차량, 주행 중 교통사고 화재는 제외되므로 기존 자동차보험 대물배상 한도를 충분히 유지해야 합니다.</p>
+          </div>
+        </section>
+
+        <section aria-label="공식 근거 및 참고 기관">
+          <h2>공식 근거 법령 및 조회 기관 안내</h2>
+          <div class="source-box">
+            <ul>
+              <li><strong>법령 근거:</strong> 국토교통부 「자동차손해배상 보장법」 제5조(보험 등의 가입 의무)·제8조(운행의 금지)·제29조(사고부담금 구상)·제46조제3항(벌칙)·제48조(과태료), 동법 시행령 제3조(책임보험금 한도)</li>
+              <li><strong>약관 및 소비자 제도:</strong> 금융위원회·금융감독원 「자동차보험 표준약관」(2026년 9월 개정 경상환자 8주룰 및 향후치료비 기준, 2026년 11월 청년층 가입 절차 개선, 2027년 보험약관 개선방안), 자동차손해배상진흥원(경상환자 장기치료 검토)</li>
+              <li><strong>요율 및 차종 기준:</strong> 보험개발원 차량모델등급 제도(1~26등급)·차량기준가액표·참조순보험요율, 손해보험협회 자동차보험 공시·보험다모아 비교 공시</li>
+              <li><strong>전기차 정책보험:</strong> 기후에너지환경부 「전기자동차 화재안심보험」(2026년 7월 1일 시행, 무공해차 통합누리집 참여 제작·수입사 기준)</li>
+            </ul>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer class="page-footer">
+      <p><strong>안내 및 면책 고지:</strong> 본 문서는 「자동차손해배상 보장법」, 금융감독원 자동차보험 표준약관 및 관계 부처 공개 정책 자료를 바탕으로 작성된 일반 정보 안내 페이지입니다. 실제 보험료, 할인특약 중복 적용 여부, 자기부담금 및 보상 범위는 가입 시점의 보험사별 약관과 개인·차량 조건에 따라 달라지므로, 계약 체결 전 반드시 해당 보험사 상품설명서 및 약관을 확인하시기 바랍니다.</p>
+      <p>작성·최종 확인 기준일: <time datetime="2026-12-24" data-auto-date="latest">2026년 12월 24일</time> (2027년 적용 기준 반영)</p>
+    </footer>
+  </div>
+</body>
 </html>
